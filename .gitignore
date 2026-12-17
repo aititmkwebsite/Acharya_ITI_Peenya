@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Original copied photos not used by the website
+/photos/
+
+# Unused copied Tumkur images
+/public/images/audio-visual/AV3.jpeg
+/public/images/audio-visual/AV4.jpeg
+/public/images/audio-visual/AV5.jpeg
+/public/images/electronics-lab.png
+/public/images/placement/
+/public/images/sports/
+/public/images/fitter-workshop.png
+/public/images/main-building.png
+/public/images/turner-workshop.png
+
+# Unused copied Tumkur images
+/public/images/audio-visual/AV3.jpeg
+/public/images/audio-visual/AV4.jpeg
+/public/images/audio-visual/AV5.jpeg
+/public/images/electronics-lab.png
+/public/images/placement/
+/public/images/sports/
+/public/images/fitter-workshop.png
+/public/images/main-building.png
+/public/images/turner-workshop.png
